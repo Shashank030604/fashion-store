@@ -1,0 +1,41 @@
+# Maven build output
+target/
+
+# Eclipse IDE files
+.classpath
+.project
+.settings/
+.factorypath
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+nb-configuration.xml
+
+# VS Code
+.vscode/
+
+# Tomcat (bundled server - don't commit)
+apache-tomcat-*/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# JAR/WAR/EAR
+*.jar
+*.war
+*.ear
+
+# Compiled class files
+*.class

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Clothify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar before login -->
+    <header class="main-header">
+        <div class="brand">Clothify</div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search for Products, Brands and More">
+        </div>
+
+        <nav class="main-nav">
+            <a href="home"><span class="nav-symbol">🏠</span> Home</a>
+            <a href="products"><span class="nav-symbol">🛍️</span> Products</a>
+            <a href="login.html"><span class="nav-symbol">🔐</span> Login</a>
+            <a href="register.html"><span class="nav-symbol">📝</span> Register</a>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Login</h1>
+        <p>Login to your Clothify account</p>
+    </section>
+
+    <section class="form-container">
+        <form class="form-box" action="login" method="post">
+            <h2>User Login</h2>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Password</label>
+            <input type="password" name="password" required>
+
+            <button type="submit">Login</button>
+
+            <p>Don't have an account? <a href="register.html">Register here</a></p>
+        </form>
+    </section>
+
+</body>
+</html>
